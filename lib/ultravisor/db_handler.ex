@@ -26,6 +26,8 @@ defmodule Ultravisor.DbHandler do
 
   @type state :: :connect | :authentication | :idle | :busy
 
+  @compile bin_opt_info: true
+
   @reconnect_timeout 2_500
   @reconnect_timeout_proxy 500
   @sock_closed [:tcp_closed, :ssl_closed]

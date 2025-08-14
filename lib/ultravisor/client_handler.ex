@@ -15,6 +15,8 @@ defmodule Ultravisor.ClientHandler do
   @behaviour :ranch_protocol
   @behaviour :gen_statem
 
+  @compile bin_opt_info: true
+
   @proto [:tcp, :ssl]
 
   @switch_active_count Application.compile_env(:ultravisor, :client_active_count)
