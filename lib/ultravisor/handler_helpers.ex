@@ -7,6 +7,7 @@
 defmodule Ultravisor.HandlerHelpers do
   @moduledoc false
 
+  @compile bin_opt_info: true
   alias Phoenix.PubSub
 
   require Ultravisor.Protocol.Server, as: Server
